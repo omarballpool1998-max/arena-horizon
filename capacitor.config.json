@@ -1,0 +1,8 @@
+{
+  "appId": "com.valhalla.broomchase",
+  "appName": "مطاردة المكنسة",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
