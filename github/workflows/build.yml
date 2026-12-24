@@ -27,7 +27,7 @@ jobs:
           java-version: '17'
 
       - name: Install dependencies
-        run: npm install
+        run: npm install && npm install --no-save @capacitor/cli@6
 
       - name: Add Android platform & Sync
         run: |
