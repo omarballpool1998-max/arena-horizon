@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>مطاردة المكنسة</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="gameCanvas"></canvas>
+
+  <div id="hud">
+    <div class="hud-group">
+      <div class="chip"><span class="lbl">المسافة</span><strong id="distVal">0m</strong></div>
+      <div class="chip gold"><span class="lbl">العملات</span><strong id="coinsVal">0</strong></div>
+      <div class="chip"><span class="lbl">الأفضل</span><strong id="bestVal">0m</strong></div>
+    </div>
+    <div class="hud-actions">
+      <button id="soundBtn" class="icon-btn" aria-label="الصوت">♪</button>
+    </div>
+  </div>
+
+  <div id="chargeWrap">
+    <div class="charge-meta">
+      <span>مكنسة الظل</span>
+      <span id="chargeText">0 / 20</span>
+    </div>
+    <div class="charge-bar">
+      <div id="chargeFill" class="charge-fill"></div>
+    </div>
+  </div>
+
+  <button id="flyBtn" class="fly-btn" disabled>امتطِ المكنسة وطر</button>
+
+  <div id="overlay" class="overlay">
+    <div class="card">
+      <div class="badge">2.5D ENDLESS CHASE</div>
+      <h1>مطاردة المكنسة</h1>
+      <p>اسحب يمين/يسار لتغيير المسار • لأعلى للقفز • لأسفل للانزلاق</p>
+      <p>اجمع 20 عملة لشحن المكنسة، ثم طِر فوق العقبات مع مغناطيس سحري واندفاع ناري.</p>
+      <div class="stats-row">
+        <div><span>أعلى مسافة</span><strong id="menuBest">0m</strong></div>
+        <div><span>إجمالي العملات</span><strong id="menuCoins">0</strong></div>
+      </div>
+      <button id="startBtn" class="primary-btn">ابدأ الهروب</button>
+    </div>
+  </div>
+
+  <script src="audio.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
